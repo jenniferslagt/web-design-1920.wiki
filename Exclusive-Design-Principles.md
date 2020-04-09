@@ -1,7 +1,5 @@
 ## Exclusive Design principles
-We actually design websites for people who use their computers in a similar way as we do. But this isn't enough if we want to design interfaces for people who are excluded. What if we design websites for real people with real disabilities? 
-This is where the exclusive design principles are getting important.
-
+We actually design websites for people who use their computers in a similar way as we do. But this isn't enough if we want to design interfaces for people who are excluded. Creating inclusive websites enables people with disabilities to lead a more independent life. What if we design websites for real people with real disabilities? This is where the exclusive design principles are getting important.
 The exclusive design principles are:
 
 ### Study situation
@@ -16,7 +14,12 @@ Take a look at Simon Dogger. He is a screen reader user and designs from a diffe
 
 
 ### Prioritise identity
+Observing the situation of people with disabilities, and designing things espially for them is a good first step. What If we let people with disbalities play an active role in the design process? Design <b>with</b> people! We can combine the insights and ideas of excluded people with the skills of a webdesigner. See them as a co-designer. For example, conventions are not optimised for people who use a screen reader. A minimalist website with some radically different patterns works better. You can also use someone's personality to enhance the user experience. 
 
+
+### Add nonsense
+How can we ligt accessible web design beyond the functional? You can add nonsense in order to come up with ideas that live on a higher conceptual level than the obvious. Think about something that is fun and interesting. Investigate the unknown. 
+For example, maybe you can make invisible animations. 
 
 
 
