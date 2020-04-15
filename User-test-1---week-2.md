@@ -14,3 +14,4 @@ I also made some notes which can be very useful:
 * Don't use too much white lines: a screenreader reads this.
 * My mp3 player didn't work.
 * You can test your app with a open source screenreader called NVDA.
+* She likes a black background.
