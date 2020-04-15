@@ -15,3 +15,5 @@ I also made some notes which can be very useful:
 * My mp3 player didn't work.
 * You can test your app with a open source screenreader called NVDA.
 * She likes a black background.
+* Think about the start point: where do you want your first focus?
+* Her trainer talks with week numbers, she doesn't likes it, but it can be useful.
